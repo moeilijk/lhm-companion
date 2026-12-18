@@ -30,10 +30,10 @@ func New(provide Provider, reset Resetter) http.Handler {
 	mux.HandleFunc("/data.json", func(w http.ResponseWriter, r *http.Request) {
 		computer := provide()
 		root := Node{
-			Text:  "Sensor",
-			Min:   "Min",
-			Value: "Value",
-			Max:   "Max",
+			Text:     "Sensor",
+			Min:      "Min",
+			Value:    "Value",
+			Max:      "Max",
 			Children: []Node{computer},
 		}
 		counter := 0
